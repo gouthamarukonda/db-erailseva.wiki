@@ -1,5 +1,1 @@
 **CUSTOMER**
-
-register:
-
-zaa
